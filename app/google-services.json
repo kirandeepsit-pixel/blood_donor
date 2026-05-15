@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82917844865",
+    "project_id": "raktha-seva-connect",
+    "storage_bucket": "raktha-seva-connect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82917844865:android:ad5c8833fed039eccfea80",
+        "android_client_info": {
+          "package_name": "com.simple.rakthasevaconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUn2diy1i1m1CEWd6A_Qt10V7RJCxmnHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
